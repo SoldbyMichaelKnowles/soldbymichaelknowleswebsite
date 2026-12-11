@@ -4,27 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michael Knowles | Houston Real Estate | Keller Williams Memorial</title>
+<meta name="description" content="Buy or sell in Houston without the stress. Michael Knowles, Keller Williams Memorial: over two decades of experience, a 12-point marketing plan, and free home buying and selling guides.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#232E66;--navy-d:#171f4a;--red:#D31145;--red-d:#b00d39;--ink:#111318;--text:#2b2f3a;--mute:#6a7080;--line:#e4e6ec;--bg:#fff;--soft:#f5f6fa;--r:6px}
+:root{--navy:#232E66;--navy-d:#171f4a;--red:#D31145;--ink:#111318;--text:#2b2f3a;--mute:#6a7080;--line:#e4e6ec;--soft:#f5f6fa;--r:6px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3{color:var(--ink);line-height:1.1;margin:0;letter-spacing:-.02em;font-weight:800}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{color:var(--ink);line-height:1.12;margin:0;letter-spacing:-.02em;font-weight:800}
 a{color:inherit}img{max-width:100%;display:block}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.ital{font-style:italic;color:var(--red)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:15px;font-weight:700;padding:14px 26px;border-radius:var(--r);border:2px solid transparent;cursor:pointer;text-decoration:none;transition:background .18s,color .18s,border-color .18s,transform .18s;line-height:1.2}
 .btn:active{transform:scale(.98)}
 .btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--ink)}
 .btn-black{background:var(--ink);color:#fff}.btn-black:hover{background:var(--red)}
 .btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
-.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.sec{padding:100px 0}.sec.soft{background:var(--soft)}
+.sec-head{max-width:760px;margin-bottom:48px}.sec-head h2{font-size:clamp(30px,4vw,48px);margin-bottom:14px}.sec-head p{font-size:17px;margin:0}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+.no-js .reveal{opacity:1;transform:none}
+@media (max-width:900px){.sec{padding:60px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body class="no-js">
 
 <style>
 .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -54,23 +61,22 @@ a{color:inherit}img{max-width:100%;display:block}
 </header>
 
 <style>
-.hero{padding:72px 0 88px;position:relative;overflow:hidden}
+.hero{padding:72px 0 80px;position:relative;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
 .hero h1{font-size:clamp(40px,5.6vw,72px);margin-bottom:24px}
 .hero h1 em{font-style:normal;color:var(--red)}
-.hero p.sub{font-size:19px;color:var(--text);max-width:600px;margin:0 0 36px}
+.hero p.sub{font-size:19px;max-width:600px;margin:0 0 36px}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap}
 .hero-media{position:relative;max-width:440px;margin-left:auto;width:100%}
 .hero-media::before{content:"";position:absolute;inset:28px -28px -28px 28px;background:var(--navy);border-radius:var(--r)}
-.hero-media::after{content:"";position:absolute;top:-14px;left:-14px;width:96px;height:96px;background:var(--red);border-radius:var(--r);z-index:0}
 .hero-media img.photo{position:relative;z-index:1;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r)}
-.hero-chip{position:absolute;z-index:2;left:-36px;bottom:36px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;box-shadow:0 10px 30px rgba(17,19,24,.14)}
-.hero-chip img{height:34px;width:auto}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:72px}
+.hero-tag{position:absolute;z-index:2;left:-28px;bottom:-4px;background:var(--red);color:#fff;padding:14px 20px;border-radius:var(--r);max-width:280px;box-shadow:0 10px 30px rgba(17,19,24,.2)}
+.hero-tag b{display:block;font-size:15px;font-weight:800}.hero-tag span{font-size:12.5px;font-weight:500;opacity:.95;font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:80px}
 .stat{padding:26px 22px;border-right:1px solid var(--line)}.stat:last-child{border-right:0}
-.stat b{display:block;font-size:30px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.1}
+.stat b{display:block;font-size:32px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.1}
 .stat span{font-size:13px;color:var(--mute);font-weight:500}
-@media (max-width:900px){.hero{padding:44px 0 56px}.hero-grid{grid-template-columns:1fr;gap:56px}.hero-media{margin:0 28px 0 0;max-width:380px}.hero-chip{left:-8px}.stats{grid-template-columns:1fr 1fr;margin-top:48px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:900px){.hero{padding:44px 0 48px}.hero-grid{grid-template-columns:1fr;gap:56px}.hero-media{margin:0 28px 0 0;max-width:380px}.hero-tag{left:-8px}.stats{grid-template-columns:1fr 1fr;margin-top:56px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 </style>
 <section class="hero" id="top">
  <div class="wrap">
@@ -86,20 +92,20 @@ a{color:inherit}img{max-width:100%;display:block}
    </div>
    <div class="hero-media">
     <img class="photo" src="assets/headshot.jpg" alt="Michael Knowles, Houston real estate agent" width="400" height="400">
-    <div class="hero-chip"><img src="assets/kw-memorial.png" alt="Keller Williams Memorial"></div>
+    <div class="hero-tag"><b>Michael Knowles</b><span>I'm Never Too Busy For Your Referrals!</span></div>
    </div>
   </div>
   <div class="stats">
-   <div class="stat"><b>20+</b><span>Years in Houston real estate</span></div>
-   <div class="stat"><b>5.0</b><span>All 5-star Google reviews</span></div>
-   <div class="stat"><b>Metro-wide</b><span>Energy Corridor to The Woodlands</span></div>
-   <div class="stat"><b>Zero</b><span>Pressure, full transparency</span></div>
+   <div class="stat"><b>20+</b><span>Years in real estate</span></div>
+   <div class="stat"><b>$84M+</b><span>Career sales volume</span></div>
+   <div class="stat"><b>327</b><span>Properties sold</span></div>
+   <div class="stat"><b>75%+</b><span>Of business from repeat clients and referrals</span></div>
   </div>
  </div>
 </section>
 
 <style>
-.about{background:var(--soft);padding:104px 0}
+.about{background:var(--soft)}
 .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
 .about-photo{position:sticky;top:110px}
 .about-photo .frame{position:relative}
@@ -110,15 +116,27 @@ a{color:inherit}img{max-width:100%;display:block}
 .about-card small{display:block;font-size:12px;color:var(--mute);font-weight:500;line-height:1.4}
 .about h2{font-size:clamp(30px,3.8vw,46px);margin-bottom:28px}
 .about p{font-size:17px;margin:0 0 20px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0}
+.prod div{background:var(--navy);color:#fff;border-radius:var(--r);padding:22px}
+.prod b{display:block;font-size:38px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.prod span{font-size:13px;opacity:.85}
+.cred{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:10px}
+.cred li{position:relative;padding-left:26px;font-size:15.5px}
+.cred li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;background:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chip{font-size:13px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px}
-@media (max-width:900px){.about{padding:64px 0}.about-grid{grid-template-columns:1fr;gap:48px}.about-photo{position:static;max-width:360px;margin-left:12px}}
+.vals{margin-top:44px;padding-top:34px;border-top:1px solid var(--line)}
+.vals h3{font-size:22px;margin-bottom:6px}.vals p.lead{font-size:15px;color:var(--mute);margin:0 0 18px}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.vgrid div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;font-size:13.5px;line-height:1.4}
+.vgrid b{display:block;color:var(--navy);font-size:14px}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr;gap:48px}.about-photo{position:static;max-width:360px;margin-left:12px}.vgrid{grid-template-columns:1fr 1fr}}
 </style>
-<section class="about" id="about">
+<section class="sec about" id="about">
  <div class="wrap about-grid">
   <div class="about-photo">
    <div class="frame"><img class="p" src="assets/headshot.jpg" alt="Michael Knowles headshot"></div>
-   <div class="about-card"><img src="assets/kw-memorial.png" alt="Keller Williams Memorial"><small>Michael Knowles<br>License #543725</small></div>
+   <div class="about-card"><img src="assets/kw-memorial.png" alt="Keller Williams Memorial"><small>Michael Knowles, CNE<br>License #543725</small></div>
   </div>
   <div>
    <p class="eyebrow">About Michael</p>
@@ -126,27 +144,265 @@ a{color:inherit}img{max-width:100%;display:block}
    <p>For more than two decades, Michael Knowles has helped buyers, sellers, and families navigate the Greater Houston real estate market with clarity, data-driven strategy, and zero pressure. Backed by Keller Williams and an all-5-star track record of Google reviews, Michael approaches real estate not as a one-time transaction, but as a long-term partnership built on transparency and results.</p>
    <p>Because Houston isn’t a single market—it’s a collection of distinct communities—Michael works across the entire metro area, from the Energy Corridor to Downtown condos and Memorial estates to Oak Forest, Katy, Sugar Land, Pearland, The Woodlands and countless neighborhoods in between. Whether he is advising a first-time buyer, coordinating pre-listing contractor renovations to maximize resale value, or guiding a family through an emotionally complex estate sale, his focus remains the same: stay one step ahead of every detail so his clients never feel overwhelmed.</p>
    <p>That commitment is why so many clients work with Michael across multiple moves—and refer their parents, siblings, and children when it’s time to buy or sell.</p>
+   <div class="prod"><div><b>$84M+</b><span>Career sales volume</span></div><div><b>327</b><span>Properties sold since 2005</span></div></div>
+   <ul class="cred">
+    <li>Texas Monthly Five Star Realtor every year since 2010</li>
+    <li>Alamo Title Top Realtor, repeatedly throughout his career</li>
+    <li>Agent Leadership Council, Keller Williams Memorial Market Center, 2006 to 2012</li>
+    <li>Former Assistant Director of Customer Services, American Red Cross, before entering real estate in 2005</li>
+   </ul>
    <div class="chips"><span class="chip">Energy Corridor</span><span class="chip">Downtown</span><span class="chip">Memorial</span><span class="chip">Oak Forest</span><span class="chip">Katy</span><span class="chip">Sugar Land</span><span class="chip">Pearland</span><span class="chip">The Woodlands</span></div>
+   <div class="vals">
+    <h3>Why Keller Williams Realty</h3>
+    <p class="lead">Michael’s affiliation with the world’s largest real estate franchise by agent count is no accident: a culture of education, agent-centric growth, and shared values. The beliefs at Keller Williams Realty, known as WI4C2TS:</p>
+    <div class="vgrid" id="values"></div>
+   </div>
   </div>
  </div>
 </section>
 
 <style>
-.search{padding:104px 0}
+.you{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.you::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;background:var(--red);transform:rotate(45deg)}
+.you .wrap{position:relative;z-index:1}
+.you .eyebrow{color:#ff8fab}
+.you h2{color:#fff;font-size:clamp(40px,7vw,92px);margin-bottom:44px}
+.you-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.you ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.you li{font-size:clamp(22px,3vw,34px);font-weight:700;font-style:italic;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);transition:padding .2s,color .2s}
+.you li:hover{padding-left:14px;color:#ff8fab}
+.you p{font-size:19px;color:#dde2f7;margin:0 0 22px}
+.you .big{font-size:56px;font-weight:800;color:#fff;line-height:1;margin:6px 0 6px;letter-spacing:-.03em}
+@media (max-width:900px){.you-grid{grid-template-columns:1fr;gap:36px}}
+</style>
+<section class="sec you" id="you">
+ <div class="wrap">
+  <p class="eyebrow">My guiding principle</p>
+  <h2>It’s all about you.</h2>
+  <div class="you-grid">
+   <ul id="youList"></ul>
+   <div class="reveal">
+    <p>My real estate business has been built around one guiding principle: it’s all about you. My entire focus is on your complete satisfaction. In fact, I work to get the job done so well that you will want to tell your friends and associates about it.</p>
+    <div class="big">75%+</div>
+    <p>Maybe that’s why over 75% of my business comes from repeat customers and referrals. Good service speaks for itself. I look forward to the opportunity to earn your business too.</p>
+    <a class="btn btn-red" href="#contact">Let’s talk</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.how-card{border:1px solid var(--line);border-top:5px solid var(--red);border-radius:var(--r);padding:32px 28px;background:#fff;transition:transform .2s,box-shadow .2s}
+.how-card:nth-child(2){border-top-color:var(--navy)}.how-card:nth-child(3){border-top-color:var(--ink)}
+.how-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,19,24,.1)}
+.how-card h3{font-size:26px;margin-bottom:12px;font-style:italic}.how-card p{margin:0;font-size:16px}
+.promise{margin-top:36px;background:var(--soft);border-left:5px solid var(--red);padding:26px 30px;font-size:19px;font-weight:600;color:var(--ink);border-radius:0 var(--r) var(--r) 0}
+@media (max-width:900px){.how-grid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="how">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">What I do for you</p><h2>Experience. Time. Resources.</h2><p>From pinpointing an optimal asking price to writing a purchase agreement and negotiating terms of sale, real estate transactions are a science. Getting a home bought or sold successfully requires all three.</p></div>
+  <div class="how-grid" id="howGrid"></div>
+  <div class="promise">All real estate agents will claim they can sell your house… I promise to sell your house at the maximum price, with minimum hassle.</div>
+ </div>
+</section>
+
+<style>
+.process{background:var(--soft)}
+.tabs{display:inline-flex;border:2px solid var(--ink);border-radius:var(--r);overflow:hidden;margin-bottom:36px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;padding:12px 28px;border:0;background:#fff;color:var(--ink);cursor:pointer;transition:background .18s,color .18s}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.tabs button:hover:not([aria-selected=true]){background:var(--soft)}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;counter-reset:st}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;position:relative;counter-increment:st}
+.step::before{content:counter(st);position:absolute;top:-14px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:18px;margin:6px 0 10px;font-style:italic;color:var(--navy)}
+.step p{margin:0;font-size:14.5px}
+.step ul{margin:0;padding-left:18px;font-size:14.5px}.step li{margin-bottom:5px}
+.tl-note{margin-top:30px;font-weight:700;color:var(--ink);font-size:17px}
+</style>
+<section class="sec process" id="process">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">The process</p><h2>Every step, handled.</h2><p>There are a lot of details to be handled when buying or selling a home. It is my job to streamline the process for you, ensuring everything is completed as quickly and efficiently as possible.</p></div>
+  <div class="tabs" role="tablist" aria-label="Process"><button role="tab" aria-selected="true" data-tab="seller">Selling your home</button><button role="tab" aria-selected="false" data-tab="buyer">Buying your home</button></div>
+  <div class="tl" id="tl" role="tabpanel"></div>
+  <div class="tl-note" id="tlNote"></div>
+ </div>
+</section>
+
+<style>
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:pl}
+.pt{border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 22px 70px;position:relative;background:#fff;font-size:15px;transition:border-color .2s,transform .2s;counter-increment:pl}
+.pt::before{content:counter(pl);position:absolute;left:20px;top:18px;font-size:34px;font-weight:800;color:var(--red);letter-spacing:-.03em;line-height:1}
+.pt:hover{border-color:var(--navy);transform:translateY(-3px)}
+@media (max-width:1000px){.plan-grid{grid-template-columns:1fr 1fr}}@media (max-width:640px){.plan-grid{grid-template-columns:1fr}}
+.faq{margin-top:72px;max-width:860px}
+.faq h3{font-size:28px;margin-bottom:20px;font-style:italic;color:var(--red)}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:700;color:var(--ink);font-size:17px}
+.qa button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.qa button::after{content:"+";font-size:24px;line-height:1;color:var(--red);flex:none}
+.qa button[aria-expanded=true]::after{content:"\2212"}
+.qa div{display:none;padding:0 0 20px;font-size:16px}.qa.open div{display:block}
+</style>
+<section class="sec" id="plan">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">My 12-point marketing plan</p><h2>Maximum exposure in the shortest period of time.</h2><p>Each step involves proven techniques that showcase your property to the key people who can either buy your home or help us find the right buyer: prospective builders, local real estate agents, and investors.</p></div>
+  <div class="plan-grid" id="planGrid"></div>
+  <div class="faq"><h3>Frequently asked questions</h3><div id="faqList"></div></div>
+ </div>
+</section>
+
+<style>
+.pricing{background:var(--soft)}
+.price-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.pyr{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 22px 18px}
+.pyr svg{width:100%;height:auto;display:block}
+.pyr g[tabindex]{cursor:pointer;outline:none}
+.pyr g[tabindex] polygon{transition:opacity .2s,transform .2s;transform-origin:center}
+.pyr g[tabindex]:hover polygon,.pyr g[tabindex]:focus-visible polygon,.pyr g.on polygon{stroke:var(--ink);stroke-width:3}
+.pyr .cap{font-size:12.5px;color:var(--mute);text-align:center;font-style:italic;margin-top:6px}
+.readout{background:var(--navy);color:#fff;border-radius:var(--r);padding:20px 22px;margin-top:16px;font-size:17px;min-height:78px}
+.readout b{color:#ff8fab}
+.price-pts{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.price-pts li{position:relative;padding-left:28px;font-size:16.5px}
+.price-pts li::before{content:"";position:absolute;left:0;top:9px;width:11px;height:11px;background:var(--red)}
+.price-h h2{font-size:clamp(30px,4vw,46px);margin-bottom:16px}
+.factors{margin-top:56px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.fac{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;text-align:center}
+.fac small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.fac b{display:block;font-size:20px;color:var(--ink);margin:6px 0 10px}
+.fac span{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--navy)}
+.fac.you-f{border-color:var(--red);background:#fff4f7}.fac.you-f span{background:var(--red);color:#fff}
+.callrow{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.callbox{background:#fff;border-left:5px solid var(--red);border-radius:0 var(--r) var(--r) 0;padding:24px 26px;font-size:17px;color:var(--ink);font-weight:600}
+.callbox small{display:block;color:var(--red);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.callbox em{font-weight:500;color:var(--mute);font-size:13.5px;display:block;margin-top:8px;font-style:normal}
+@media (max-width:900px){.price-grid{grid-template-columns:1fr}.factors{grid-template-columns:1fr 1fr}.callrow{grid-template-columns:1fr}}
+</style>
+<section class="sec pricing" id="pricing">
+ <div class="wrap">
+  <div class="price-grid">
+   <div class="pyr">
+    <svg id="pyr" viewBox="0 0 520 330" role="group" aria-label="Pricing pyramid: percentage of potential buyers who will look at a property, by asking price compared to market value"></svg>
+    <div class="cap">Percentage of potential buyers who will look at the property</div>
+    <div class="readout" id="pyrOut" aria-live="polite">Select a layer to see how asking price compares with buyer interest.</div>
+   </div>
+   <div class="price-h">
+    <p class="eyebrow">The power of pricing</p>
+    <h2>The right price is important.</h2>
+    <p style="font-size:17px;margin:0">A property generates the most interest when it first hits the market. The number of showings is greatest during this time if it is priced at a realistic market value.</p>
+    <ul class="price-pts">
+     <li>Properties priced too high attract fewer buyers, showings, and offers.</li>
+     <li>Properties priced at market value generate more buyer interest.</li>
+     <li>Pricing your property competitively will generate the most activity from agents and buyers.</li>
+     <li>Pricing too high may make it necessary to drop the price below market value to compete with new, well-priced listings.</li>
+    </ul>
+   </div>
+  </div>
+  <div class="factors" id="factors"></div>
+  <div class="callrow">
+   <div class="callbox"><small>The price reduction</small>The price reduction is the sharpest tool in our toolbox. We don’t want to have to use this tool. If we do, we only want to use it once.</div>
+   <div class="callbox"><small>A word about staging</small>Staging your home is the single best action you can take to achieve your goal of getting the most for your house in the shortest amount of time!<em>Staging research: National Association of REALTORS®, 2025.</em></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.tool{border:1px solid var(--line);border-radius:10px;background:#fff;padding:32px 30px}
+.tool h3{font-size:26px;margin-bottom:6px}.tool p.lead{margin:0 0 22px;font-size:15px;color:var(--mute)}
+.prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:0 0 6px}.prog i{display:block;height:100%;width:0;background:var(--red);transition:width .3s}
+.prog-t{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:18px}
+.ck h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:18px 0 6px}
+.ck label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;cursor:pointer;border-bottom:1px solid var(--soft)}
+.ck input{margin-top:5px;width:17px;height:17px;accent-color:var(--navy);flex:none}
+.ck input:checked+span{text-decoration:line-through;color:var(--mute)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc-grid .full{grid-column:1/-1}
+.fl{display:flex;flex-direction:column;gap:6px}
+.fl label{font-size:13px;font-weight:700;color:var(--ink)}
+.fl input,.fl select,.fl textarea{font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid #cfd3de;border-radius:var(--r);background:#fff;color:var(--ink);width:100%}
+.fl input:hover,.fl select:hover,.fl textarea:hover{border-color:var(--ink)}
+.res{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--r);padding:22px}
+.res .tot{font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.res small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#ff8fab;font-weight:700}
+.res table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px}
+.res td{padding:6px 0;border-top:1px solid rgba(255,255,255,.18)}.res td:last-child{text-align:right;font-weight:700}
+.res .note{font-size:12.5px;opacity:.8;margin-top:12px}
+@media (max-width:900px){.tools-grid{grid-template-columns:1fr}.calc-grid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="tools">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Free tools</p><h2>Get ready, and know your numbers.</h2><p>Two quick tools drawn from Michael’s guides: a prep checklist for sellers and a payment estimator for buyers.</p></div>
+  <div class="tools-grid">
+   <div class="tool">
+    <h3>Preparing your home for sale</h3><p class="lead">It’s a fact: the highest market value often comes down to first impressions. Check items off as you go.</p>
+    <div class="prog"><i id="ckBar"></i></div><div class="prog-t" id="ckTxt">0 of 0 done</div>
+    <div class="ck" id="ckList"></div>
+   </div>
+   <div class="tool">
+    <h3>Predict your monthly payment</h3><p class="lead">Your monthly payment (PITI) is principal, interest, property taxes, and homeowners insurance.</p>
+    <form class="calc-grid" id="calc" onsubmit="return false">
+     <div class="fl"><label for="c1">Loan amount ($)</label><input id="c1" type="number" min="0" step="1000" value="450000" inputmode="numeric"></div>
+     <div class="fl"><label for="c2">Interest rate (%)</label><input id="c2" type="number" min="0" max="25" step="0.125" value="7.5" inputmode="decimal"></div>
+     <div class="fl"><label for="c3">Loan term</label><select id="c3"><option value="30">30 years</option><option value="20">20 years</option><option value="15">15 years</option></select></div>
+     <div class="fl"><label for="c4">Property taxes ($ per year)</label><input id="c4" type="number" min="0" step="100" value="0" inputmode="numeric"></div>
+     <div class="fl full"><label for="c5">Homeowners insurance ($ per year)</label><input id="c5" type="number" min="0" step="100" value="0" inputmode="numeric"></div>
+    </form>
+    <div class="res" aria-live="polite">
+     <small>Estimated monthly payment</small><div class="tot" id="rTot">$0</div>
+     <table><tr><td>Principal and interest</td><td id="rPI"></td></tr><tr><td>Property taxes</td><td id="rT"></td></tr><tr><td>Homeowners insurance</td><td id="rI"></td></tr><tr><td>Typical closing costs (2 to 5% of loan)</td><td id="rC"></td></tr></table>
+     <div class="note">Starting values are Michael’s example: a $450,000 loan at 7.5% on a 30-year fixed loan is about $3,146 per month in principal and interest. Enter your own taxes and insurance. An illustration only, not a loan quote.</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.clients{background:var(--soft)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{font:inherit;font-size:14px;font-weight:700;padding:9px 18px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .18s,color .18s}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}.filters button:hover:not([aria-pressed=true]){background:var(--soft)}
+.tm-wall{columns:3;column-gap:20px}
+.tm{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;margin:0 0 20px}
+.tm::before{content:"\201C";display:block;font-size:54px;line-height:.6;color:var(--red);font-weight:800;margin-bottom:8px}
+.tm p{margin:0 0 14px;font-size:15px}
+.tm.clamp p{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
+.tm b{display:block;font-size:14px;color:var(--navy)}
+.tm button{all:unset;cursor:pointer;font-size:13px;font-weight:700;color:var(--red);text-decoration:underline;text-underline-offset:3px;display:block;margin:-4px 0 12px}
+.tm button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.more-row{text-align:center;margin-top:12px}
+.rev-link{margin-top:20px;font-size:15px}
+@media (max-width:1000px){.tm-wall{columns:2}}@media (max-width:640px){.tm-wall{columns:1}}
+</style>
+<section class="sec clients" id="clients">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">What my clients say</p><h2>Their words, not mine.</h2><p>Sellers and buyers who have worked with Michael, from first-time buyers to seasoned investors.</p></div>
+  <div class="filters" role="group" aria-label="Filter reviews"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="sell">Sellers</button><button aria-pressed="false" data-f="buy">Buyers</button></div>
+  <div class="tm-wall" id="tmWall"></div>
+  <div class="more-row"><button class="btn btn-line" id="tmMore" type="button">Show all reviews</button></div>
+  <p class="rev-link">Want more? <a id="googleRev" href="#" style="font-weight:700;color:var(--navy)">Read Michael’s reviews on Google</a>.</p>
+ </div>
+</section>
+
+<style>
 .search-card{background:var(--navy);color:#fff;border-radius:10px;padding:64px;position:relative;overflow:hidden}
-.search-card::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;background:var(--red);transform:rotate(45deg);opacity:.95}
+.search-card::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;background:var(--red);transform:rotate(45deg)}
 .search-card>*{position:relative;z-index:1}
 .search-card .eyebrow{color:#ff8fab}
 .search-card h2{color:#fff;font-size:clamp(30px,4vw,48px);max-width:640px;margin-bottom:14px}
 .search-card p.lead{font-size:17px;color:#d6daf0;max-width:560px;margin:0 0 36px}
-.bar{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;gap:0;background:#fff;border-radius:8px;padding:8px;max-width:900px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.bar{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;background:#fff;border-radius:8px;padding:8px;max-width:900px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
 .field{padding:8px 18px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
 .field label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 .field select{border:0;background:transparent;font:inherit;font-size:15px;font-weight:600;color:var(--ink);padding:4px 0;margin-left:-3px;cursor:pointer;width:100%}
 .bar .btn{border-radius:6px;padding:0 32px;min-height:56px}
-@media (max-width:900px){.search{padding:56px 0}.search-card{padding:36px 22px}.bar{grid-template-columns:1fr;gap:4px}.field{border-right:0;border-bottom:1px solid var(--line);padding:10px 14px}.bar .btn{margin-top:6px}}
+@media (max-width:900px){.search-card{padding:36px 22px}.bar{grid-template-columns:1fr;gap:4px}.field{border-right:0;border-bottom:1px solid var(--line);padding:10px 14px}.bar .btn{margin-top:6px}}
 </style>
-<section class="search" id="search">
+<section class="sec" id="search" style="padding-top:20px">
  <div class="wrap">
   <div class="search-card">
    <p class="eyebrow">Property search</p>
@@ -163,37 +419,37 @@ a{color:inherit}img{max-width:100%;display:block}
 </section>
 
 <style>
-.guides{background:var(--soft);padding:104px 0}
-.sec-head{max-width:720px;margin-bottom:52px}.sec-head h2{font-size:clamp(30px,4vw,48px);margin-bottom:14px}.sec-head p{font-size:17px;margin:0}
+.guides{background:var(--soft)}
 .gcards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .gcard{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .gcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,19,24,.1)}
-.cover{padding:36px 32px;color:#fff;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.cover.sell{background:var(--red)}.cover.buy{background:var(--navy)}
-.cover::after{content:"";position:absolute;right:-40px;bottom:-40px;width:170px;height:170px;border:26px solid rgba(255,255,255,.14);border-radius:50%}
-.cover .tag{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.cover h3{color:#fff;font-size:26px;line-height:1.15;margin-top:34px;position:relative;z-index:1}
-.cover small{font-size:14px;font-weight:500;opacity:.9;display:block;margin-top:10px;position:relative;z-index:1}
-.gbody{padding:28px 32px 32px;display:flex;flex-direction:column;gap:18px;flex:1}
-.gdesc{font-size:15px;color:var(--text)}
-.gdesc p{margin:0 0 12px}.gdesc .more{display:none}.gdesc.open .more{display:block}
+.cover{background:#fff;position:relative}
+.cover .band{background:var(--navy);padding:22px 28px 16px;color:#fff}
+.cover .band b{display:block;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.cover .band i{display:block;font-size:17px;color:#c9d4ff;font-weight:500}
+.cover .tag{background:var(--red);color:#fff;font-size:12.5px;font-weight:600;padding:5px 28px;display:flex;justify-content:space-between}
+.cover .body{display:flex;gap:16px;align-items:center;padding:20px 28px}
+.cover .body img.h{width:84px;height:84px;object-fit:cover;border-radius:var(--r)}
+.cover .body h3{font-size:21px;line-height:1.2}.cover .body small{display:block;color:var(--mute);font-size:13.5px;margin-top:6px}
+.gbody{padding:4px 28px 30px;display:flex;flex-direction:column;gap:16px;flex:1}
+.gdesc{font-size:15px}.gdesc p{margin:0 0 12px}.gdesc .more{display:none}.gdesc.open .more{display:block}
 .toggle{align-self:flex-start;background:none;border:0;padding:0;font:inherit;font-size:14px;font-weight:700;color:var(--navy);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.gactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
-.gactions .btn{padding:12px 20px;font-size:14px}
-@media (max-width:900px){.guides{padding:64px 0}.gcards{grid-template-columns:1fr}.gbody,.cover{padding-left:22px;padding-right:22px}}
+.gactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}.gactions .btn{padding:12px 20px;font-size:14px}
+@media (max-width:900px){.gcards{grid-template-columns:1fr}.cover .band,.cover .body,.gbody{padding-left:20px;padding-right:20px}.cover .tag{padding-left:20px;padding-right:20px}}
 </style>
-<section class="guides" id="guides">
+<section class="sec guides" id="guides">
  <div class="wrap">
-  <div class="sec-head"><p class="eyebrow">Free home guides</p><h2>Two playbooks. One clear roadmap.</h2><p>Free, practical guides built on two decades of Houston transactions. Enter your details once to unlock instant access.</p></div>
+  <div class="sec-head"><p class="eyebrow">Free home guides</p><h2>Two guides. One clear roadmap.</h2><p>The same guides Michael shares with his clients, step by step and in his own words. Enter your details once to unlock instant access.</p></div>
   <div class="gcards">
    <article class="gcard" id="selling-guide">
-    <div class="cover sell"><span class="tag">Seller’s guide</span><div><h3>The Greater Houston Home Seller’s Playbook</h3><small>How to Maximize Your Equity &amp; Sell with Confidence</small></div></div>
+    <div class="cover"><div class="band"><b>A guide</b><i>to selling your home</i></div><div class="tag"><span>Michael Knowles</span><span>Keller Williams Memorial</span></div>
+     <div class="body"><img class="h" src="assets/headshot.jpg" alt=""><div><h3>A Guide to Selling Your Home</h3><small>How to sell at the maximum price, with minimum hassle</small></div></div></div>
     <div class="gbody">
      <div class="gdesc">
-      <p>Selling a home in Greater Houston requires more than putting a sign in the yard—it takes strategic preparation, hyper-local pricing, and tight execution from day one. Built on 2 Decades of Houston market experience and insights from exclusively five-star client transactions—spanning the Energy Corridor to Downtown condos and Memorial estates to Oak Forest, Katy, Sugar Land, Pearland, The Woodlands, and countless neighborhoods in between—this guide walks you through the exact steps that turn standard listings into top-dollar sales.</p>
+      <p>Selling a home requires more than putting a sign in the yard. It takes strategic preparation, hyper-local pricing, and tight execution from day one. Built on two decades of market experience and insights from exclusively five-star client transactions, this guide walks you through the exact steps that turn standard listings into top-dollar sales.</p>
       <div class="more">
-       <p>Inside, you’ll learn how to pinpoint high-ROI updates without overspending, keep pre-listing contractors on schedule, and use true neighborhood comps to price your home for immediate, competitive demand. It also covers how professional photography, targeted staging, and clear property differentiation make your listing stand out—helping you attract strong, above-asking offers early while avoiding costly inspection or negotiation surprises.</p>
-       <p>Whether you are navigating a simultaneous buy-and-sell, relocating out of town, evaluating an all-cash or builder offer, or managing an estate transition, this playbook gives you a clear roadmap from prep to closing. Download your free copy today to see the proven strategies Michael Knowles uses to protect your bottom line and deliver a smooth, stress-free sale.</p>
+       <p>Inside, you’ll find Michael’s 12-point marketing plan, the pricing pyramid, how to price your home for immediate, competitive demand, and how staging and preparation make your listing stand out, helping you attract strong offers early while avoiding costly surprises.</p>
+       <p>Whether you are navigating a simultaneous buy-and-sell, relocating out of town, evaluating an all-cash or builder offer, or managing an estate transition, this guide gives you a clear roadmap from prep to closing. Download your free copy today to see the proven strategies Michael Knowles uses to protect your bottom line and deliver a smooth, stress-free sale.</p>
       </div>
      </div>
      <button class="toggle" type="button">Read full description</button>
@@ -201,13 +457,14 @@ a{color:inherit}img{max-width:100%;display:block}
     </div>
    </article>
    <article class="gcard" id="buying-guide">
-    <div class="cover buy"><span class="tag">Buyer’s guide</span><div><h3>The Greater Houston Home Buyer’s Playbook</h3><small>How to Find the Right Home &amp; Win in Any Market</small></div></div>
+    <div class="cover"><div class="band"><b>Buyer’s guide</b><i>to buying your home</i></div><div class="tag"><span>Michael Knowles</span><span>Keller Williams Memorial</span></div>
+     <div class="body"><img class="h" src="assets/headshot.jpg" alt=""><div><h3>A Guide to Buying Your Home</h3><small>From your first showing to the closing table</small></div></div></div>
     <div class="gbody">
      <div class="gdesc">
-      <p>Buying a home in Greater Houston can feel overwhelming—especially when you’re navigating dozens of distinct neighborhoods, fast-moving listings, and complex contract details. Built on over two decades of Houston market experience and insights from exclusively five-star client transactions—spanning the Energy Corridor to Downtown condos and Memorial estates to Oak Forest, Katy, Sugar Land, Pearland, The Woodlands, and countless neighborhoods in between—this guide gives you a clear, step-by-step roadmap to buying with total confidence.</p>
+      <p>Buying a home can feel overwhelming, especially when you’re navigating fast-moving listings and complex contract details. Built on over two decades of market experience and insights from exclusively five-star client transactions, this guide gives you a clear, step-by-step roadmap to buying with total confidence.</p>
       <div class="more">
-       <p>Inside, you’ll learn how to narrow your search to the right communities for your lifestyle and commute, look past misleading online photos to spot hidden gems, and recognize red flags before making an offer. It also breaks down how to structure a winning bid without overpaying—even in competitive pockets—while protecting your budget through smart inspections, financing strategy, and proactive contract management.</p>
-       <p>Whether you are buying your very first starter home, relocating to Houston on a tight schedule, hunting for a remodel opportunity, or coordinating a simultaneous sale and purchase, this playbook keeps you one step ahead from your first showing to the closing table. Download your free copy today to see how Michael Knowles makes your Houston home search organized, stress-free, and successful.</p>
+       <p>Inside, you’ll learn how much home you can afford, how to choose the right neighborhood and the right lender, how buyer’s agency works, what to expect from inspections and warranties, and how the loan process and closing unfold, all while protecting your budget through smart inspections, financing strategy, and proactive contract management.</p>
+       <p>Whether you are buying your very first starter home, relocating on a tight schedule, hunting for a remodel opportunity, or coordinating a simultaneous sale and purchase, this guide keeps you one step ahead from your first showing to the closing table. Download your free copy today to see how Michael Knowles makes your home search organized, stress-free, and successful.</p>
       </div>
      </div>
      <button class="toggle" type="button">Read full description</button>
@@ -219,29 +476,23 @@ a{color:inherit}img{max-width:100%;display:block}
 </section>
 
 <style>
-.contact{padding:104px 0}
 .contact-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
 .contact h2{font-size:clamp(30px,4vw,48px);margin-bottom:14px}.contact .lead{font-size:17px;margin:0 0 34px}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form-grid .full{grid-column:1/-1}
-.fl{display:flex;flex-direction:column;gap:6px}
-.fl label{font-size:13px;font-weight:700;color:var(--ink)}
-.fl input,.fl select,.fl textarea{font:inherit;font-size:15px;padding:13px 14px;border:1.5px solid #cfd3de;border-radius:var(--r);background:#fff;color:var(--ink);width:100%}
-.fl input:hover,.fl select:hover,.fl textarea:hover{border-color:var(--ink)}
-.fl textarea{min-height:130px;resize:vertical}
-.err{font-size:12.5px;color:var(--red);min-height:0;font-weight:600}
+.err{font-size:12.5px;color:var(--red);font-weight:600}
 .fl.bad input,.fl.bad select,.fl.bad textarea{border-color:var(--red)}
+.fl textarea{min-height:130px;resize:vertical}
 .form-ok{display:none;background:var(--soft);border-left:4px solid var(--navy);padding:22px;border-radius:var(--r)}
 .form-ok b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
 .info{background:var(--navy);color:#fff;border-radius:10px;padding:36px 32px;position:sticky;top:104px}
 .info h3{color:#fff;font-size:22px;margin-bottom:22px}
-.info ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-.info li{display:flex;gap:14px;font-size:15px}
+.info ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}.info li{font-size:15px}
 .info li small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#ff8fab;font-weight:700}
 .info a{text-decoration:none;font-weight:600}.info a:hover{text-decoration:underline}
 .info .logo{margin-top:26px;background:#fff;border-radius:var(--r);padding:14px 16px}.info .logo img{height:36px;width:auto}
-@media (max-width:900px){.contact{padding:64px 0}.contact-grid{grid-template-columns:1fr}.info{position:static}.form-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}.info{position:static}.form-grid{grid-template-columns:1fr}}
 </style>
-<section class="contact" id="contact">
+<section class="sec contact" id="contact">
  <div class="wrap contact-grid">
   <div>
    <p class="eyebrow">Contact &amp; consultation</p>
@@ -262,10 +513,10 @@ a{color:inherit}img{max-width:100%;display:block}
   <aside class="info">
    <h3>Michael Knowles</h3>
    <ul>
-    <li><div><small>Phone</small><a href="tel:7133017414">713-301-7414</a></div></li>
-    <li><div><small>Email</small><a href="mailto:michaelknowles@kw.com">michaelknowles@kw.com</a></div></li>
-    <li><div><small>Brokerage</small>Keller Williams Memorial<br>1220 Augusta Drive, Suite 300<br>Houston, TX 77057</div></li>
-    <li><div><small>License #</small>543725</div></li>
+    <li><small>Phone</small><a href="tel:7133017414">713-301-7414</a></li>
+    <li><small>Email</small><a href="mailto:michaelknowles@kw.com">michaelknowles@kw.com</a></li>
+    <li><small>Brokerage</small>Keller Williams Memorial<br>1220 Augusta Drive, Suite 300<br>Houston, TX 77057</li>
+    <li><small>License #</small>543725</li>
    </ul>
    <div class="logo"><img src="assets/kw-memorial.png" alt="Keller Williams Memorial"></div>
   </aside>
@@ -277,12 +528,10 @@ footer{background:var(--ink);color:#b9bdca;padding:64px 0 36px;font-size:13.5px}
 .f-top{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px;padding-bottom:40px;border-bottom:1px solid #2b2f3a}
 .f-top h4{color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
 .f-top a{color:#b9bdca;text-decoration:none;display:block;padding:3px 0}.f-top a:hover{color:#fff;text-decoration:underline}
-.f-brand{display:flex;gap:14px;align-items:center;margin-bottom:16px}.f-brand img{height:52px;width:auto;background:#fff;border-radius:4px;padding:4px}
-.f-brand b{color:#fff;font-size:18px}
+.f-brand{display:flex;gap:14px;align-items:center;margin-bottom:16px}.f-brand img{height:52px;width:auto;background:#fff;border-radius:4px;padding:4px}.f-brand b{color:#fff;font-size:18px}
 .f-kw{background:#fff;border-radius:var(--r);padding:10px 14px;display:inline-block;margin-top:14px}.f-kw img{height:30px;width:auto}
 .f-legal{padding-top:30px;display:grid;gap:18px}
-.eho{display:flex;align-items:center;gap:14px}
-.eho svg{flex:none}.eho span{font-size:12px;line-height:1.5}
+.eho{display:flex;align-items:center;gap:14px}.eho svg{flex:none}.eho span{font-size:12px;line-height:1.5}
 .f-legal p{margin:0;font-size:12.5px;line-height:1.7}.f-legal b{color:#fff}
 .f-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;color:#8a8f9e;font-size:12.5px}
 @media (max-width:900px){.f-top{grid-template-columns:1fr;gap:32px}}
@@ -295,7 +544,7 @@ footer{background:var(--ink);color:#b9bdca;padding:64px 0 36px;font-size:13.5px}
     <div>Keller Williams Memorial<br>1220 Augusta Drive, Suite 300, Houston, TX 77057<br>713-301-7414 · michaelknowles@kw.com</div>
     <div class="f-kw"><img src="assets/kw-memorial.png" alt="Keller Williams Memorial"></div>
    </div>
-   <div><h4>Explore</h4><a href="#about">About</a><a href="#search">Property Search</a><a href="#buying-guide">Buying Guide</a><a href="#selling-guide">Selling Guide</a><a href="#contact">Contact</a></div>
+   <div><h4>Explore</h4><a href="#about">About</a><a href="#process">The process</a><a href="#search">Property Search</a><a href="#buying-guide">Buying Guide</a><a href="#selling-guide">Selling Guide</a><a href="#contact">Contact</a></div>
    <div><h4>Follow</h4><a href="#" data-social="facebook">Facebook</a><a href="#" data-social="instagram">Instagram</a><a href="#" data-social="linkedin">LinkedIn</a><a href="#" data-social="google">Google Reviews</a></div>
   </div>
   <div class="f-legal">
@@ -305,7 +554,7 @@ footer{background:var(--ink);color:#b9bdca;padding:64px 0 36px;font-size:13.5px}
    </div>
    <p><b>Information about Brokerage Services (IABS):</b> <a id="iabsLink" href="https://www.trec.texas.gov/sites/default/files/pdf-forms/OP-K.pdf" target="_blank" rel="noopener" style="color:#fff">View the Texas Real Estate Commission IABS form</a>. Replace with your brokerage’s current IABS link.</p>
    <p><b>TREC Consumer Protection Notice:</b> The Texas Real Estate Commission (TREC) regulates real estate brokers and sales agents, real estate inspectors, home warranty companies, easement and right-of-way agents, and timeshare interest providers. You can find more information and check the status of a license holder at <a href="https://www.trec.texas.gov" target="_blank" rel="noopener" style="color:#fff">www.trec.texas.gov</a>. You can send a complaint against a license holder to TREC. A complaint form is available on TREC’s website. If you have questions or issues about the activities of a license holder, the complaint process, or the recovery fund, please visit the website or contact TREC at: Texas Real Estate Commission, P.O. Box 12188, Austin, Texas 78711-2188, 512-936-3000.</p>
-   <p>Listing data and the property search are provided through the Keller Williams IDX site at michaelknowles.kw.com. Michael Knowles, Keller Williams Memorial, Texas License #543725.</p>
+   <p>Listing data and the property search are provided through the Keller Williams IDX site at michaelknowles.kw.com. Michael Knowles, Keller Williams Memorial, Texas License #543725. Guide content is general information, not legal, tax, or financial advice.</p>
   </div>
   <div class="f-bottom"><span>Copyright © Michael Knowles, Keller Williams Memorial. All rights reserved.</span><span>Each office is independently owned and operated.</span></div>
  </div>
@@ -329,26 +578,7 @@ footer{background:var(--ink);color:#b9bdca;padding:64px 0 36px;font-size:13.5px}
 .okbox .tick{width:60px;height:60px;border-radius:50%;background:var(--navy);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
 .okbox .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 @media (max-width:520px){.dlg-in{padding:28px 20px}.mgrid,.radios{grid-template-columns:1fr}}
-.reader{position:fixed;inset:0;z-index:110;background:#fff;display:none;flex-direction:column}
-.reader.show{display:flex}
-.r-bar{display:flex;align-items:center;gap:14px;padding:12px 24px;border-bottom:1px solid var(--line);background:#fff}
-.r-bar img{height:34px;width:auto}.r-bar b{font-size:14px;color:var(--ink)}
-.r-bar .btn{margin-left:auto;padding:9px 18px;font-size:14px}
-.r-body{overflow-y:auto;flex:1;padding:48px 24px 80px}
-.r-art{max-width:740px;margin:0 auto}
-.r-art .cv{background:var(--navy);color:#fff;border-radius:10px;padding:44px 36px;margin-bottom:36px}
-.r-art .cv.sell{background:var(--red)}
-.r-art .cv h1{color:#fff;font-size:clamp(28px,4.4vw,42px);margin-bottom:12px}.r-art .cv p{margin:0;font-size:18px;opacity:.92}
-.r-art h2{font-size:24px;margin:40px 0 12px;color:var(--navy)}
-.r-art p{font-size:17px;margin:0 0 16px}
-.r-art ul{padding-left:0;list-style:none;margin:0 0 16px}
-.r-art li{position:relative;padding:8px 0 8px 28px;border-bottom:1px solid var(--line);font-size:16px}
-.r-art li::before{content:"";position:absolute;left:4px;top:17px;width:9px;height:9px;background:var(--red)}
-.r-art .intro{font-size:19px;color:var(--ink)}
-.r-art .close{background:var(--soft);border-left:4px solid var(--red);padding:22px;border-radius:var(--r);margin-top:44px;font-weight:600;color:var(--ink)}
-.r-art .disc{font-size:12.5px;color:var(--mute);margin-top:22px}
 </style>
-
 <div class="modal" id="mGuide" role="dialog" aria-modal="true" aria-labelledby="gTitle">
  <div class="dlg"><button class="x" data-close aria-label="Close">&times;</button>
   <div class="dlg-in">
@@ -369,13 +599,12 @@ footer{background:var(--ink);color:#b9bdca;padding:64px 0 36px;font-size:13.5px}
     </form>
    </div>
    <div id="gOk" class="okbox" style="display:none" role="status">
-    <div class="tick">&#10003;</div><h3>Thank you! Your guide is on its way.</h3><p class="lead" id="gOkLead">Your access is unlocked below.</p>
+    <div class="tick">&#10003;</div><h3>Thank you! Your guide is on its way.</h3><p class="lead">Your access is unlocked below.</p>
     <div class="btns"><button class="btn btn-black" type="button" id="gRead">Read the guide now</button><a class="btn btn-line" id="gPdf" href="#" target="_blank" rel="noopener" style="display:none">Download PDF</a></div>
    </div>
   </div>
  </div>
 </div>
-
 <div class="modal" id="mMls" role="dialog" aria-modal="true" aria-labelledby="mTitle">
  <div class="dlg"><button class="x" data-close aria-label="Close">&times;</button>
   <div class="dlg-in">
@@ -398,21 +627,78 @@ footer{background:var(--ink);color:#b9bdca;padding:64px 0 36px;font-size:13.5px}
  </div>
 </div>
 
-<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="Guide reader">
- <div class="r-bar"><img src="assets/mk-badge.png" alt=""><b id="rName"></b><button class="btn btn-black" type="button" data-close-reader>Close</button></div>
- <div class="r-body" id="rBody"></div>
+<style>
+.deck{position:fixed;inset:0;z-index:110;background:#fff;display:none;flex-direction:column}
+.deck.show{display:flex}
+.d-band{background:var(--navy);color:#fff;padding:14px 28px 12px;display:flex;align-items:flex-end;gap:20px}
+.d-band b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.d-band i{display:block;font-size:15px;color:#c9d4ff;font-weight:500;margin-top:2px}
+.d-band .sp{flex:1}
+.d-band .btn{padding:9px 16px;font-size:13.5px}
+.d-band .btn-line{color:#fff;border-color:#fff}.d-band .btn-line:hover{background:#fff;color:var(--navy)}
+.d-tag{background:var(--red);color:#fff;font-size:12.5px;font-weight:600;padding:5px 28px;display:flex;justify-content:space-between;gap:12px}
+.d-main{flex:1;display:grid;grid-template-columns:260px 1fr;min-height:0}
+.d-toc{border-right:1px solid var(--line);overflow-y:auto;padding:14px 0;background:var(--soft)}
+.d-toc button{all:unset;box-sizing:border-box;display:block;width:100%;padding:9px 22px;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);border-left:4px solid transparent}
+.d-toc button:hover{background:#fff}.d-toc button.on{background:#fff;border-left-color:var(--red);color:var(--ink);font-weight:800}
+.d-toc button:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.d-slide{overflow-y:auto;padding:44px 48px 40px}
+.d-in{max-width:820px;margin:0 auto}
+.d-k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}
+.d-in h2{font-size:clamp(26px,3.6vw,40px);font-style:italic;color:var(--red);margin-bottom:24px}
+.d-in p{font-size:17px;margin:0 0 16px}
+.d-in ul.b{padding-left:0;list-style:none;margin:0 0 16px}
+.d-in ul.b li{position:relative;padding:7px 0 7px 26px;font-size:16.5px}
+.d-in ul.b li::before{content:"";position:absolute;left:3px;top:17px;width:9px;height:9px;background:var(--red)}
+.d-in ol.n{margin:0 0 16px;padding-left:0;list-style:none;counter-reset:n}
+.d-in ol.n li{counter-increment:n;position:relative;padding:9px 0 9px 44px;font-size:16.5px;border-bottom:1px solid var(--line)}
+.d-in ol.n li::before{content:counter(n);position:absolute;left:0;top:7px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.d-in .cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:0 0 18px}
+.d-in .cg>div{border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:var(--r);padding:18px 20px;background:#fff}
+.d-in .cg h3{font-size:17px;color:var(--navy);margin-bottom:8px}.d-in .cg p{font-size:15px;margin:0}
+.d-in .cg ul{margin:0;padding-left:18px;font-size:15px}.d-in .cg li{margin-bottom:4px}
+.d-in .call{background:var(--soft);border-left:5px solid var(--red);padding:20px 24px;border-radius:0 var(--r) var(--r) 0;font-size:18px;font-weight:700;color:var(--navy);margin:8px 0 18px}
+.d-in .qa{border-bottom:1px solid var(--line);padding:16px 0}.d-in .qa h3{font-size:17px;margin-bottom:6px;color:var(--navy)}.d-in .qa p{margin:0;font-size:15.5px}
+.d-in .stats2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}.d-in .stats2 div{background:var(--navy);color:#fff;border-radius:var(--r);padding:22px;text-align:center}.d-in .stats2 b{display:block;font-size:42px;font-weight:800;line-height:1}.d-in .stats2 span{font-size:13px;opacity:.85}
+.d-in blockquote{margin:0 0 22px;padding:0 0 0 20px;border-left:4px solid var(--red)}.d-in blockquote p{font-size:16px;font-style:italic;margin:0 0 6px}.d-in blockquote cite{font-style:normal;font-weight:800;color:var(--red);font-size:14px}
+.d-in table{border-collapse:collapse;margin:0 0 18px;min-width:320px}.d-in th{background:var(--navy);color:#fff;text-align:left;padding:10px 16px;font-size:14px}.d-in td{padding:10px 16px;border:1px solid var(--line);font-size:15.5px}
+.d-in .pyr{border:0;padding:0;background:none;margin-bottom:12px}
+.d-foot{border-top:1px solid var(--line);padding:12px 28px;display:flex;align-items:center;gap:16px;background:#fff}
+.d-foot .pg{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}.d-foot .pg i{display:block;height:100%;background:var(--red);width:0;transition:width .25s}
+.d-foot small{font-size:13px;color:var(--mute);font-weight:600;min-width:70px;text-align:center}
+.d-foot .btn{padding:10px 20px;font-size:14px}
+.d-contact{font-size:12px;color:var(--mute);padding:8px 28px 12px;text-align:center;border-top:1px solid var(--soft)}
+.d-sel{display:none}
+@media (max-width:860px){.d-main{grid-template-columns:1fr}.d-toc{display:none}.d-sel{display:block;margin:10px 28px 0;font:inherit;font-weight:700;padding:10px;border:1.5px solid #cfd3de;border-radius:var(--r)}.d-slide{padding:26px 22px}.d-band{padding:12px 18px}.d-band b{font-size:24px}.d-tag{padding:5px 18px}.d-in .stats2{grid-template-columns:1fr}}
+</style>
+<div class="deck" id="deck" role="dialog" aria-modal="true" aria-label="Guide">
+ <div class="d-band"><div><b id="dBand"></b><i id="dSub"></i></div><div class="sp"></div><a class="btn btn-line" id="dPdf" href="#" target="_blank" rel="noopener" style="display:none">Download PDF</a><button class="btn btn-red" type="button" id="dClose">Close</button></div>
+ <div class="d-tag"><span>Michael Knowles</span><span id="dTag"></span></div>
+ <select class="d-sel" id="dSel" aria-label="Jump to section"></select>
+ <div class="d-main"><nav class="d-toc" id="dToc" aria-label="Guide sections"></nav><div class="d-slide" id="dSlide" tabindex="-1"><div class="d-in" id="dIn"></div></div></div>
+ <div class="d-foot"><button class="btn btn-line" type="button" id="dPrev">Back</button><div class="pg"><i id="dPg"></i></div><small id="dCount"></small><button class="btn btn-black" type="button" id="dNext">Next</button></div>
+ <div class="d-contact">Michael Knowles 713-301-7414 | michaelknowles@kw.com | Keller Williams Memorial | License #543725</div>
 </div>
 
 <script src="guides.js"></script>
 <script>
 (function(){
+document.body.classList.remove("no-js");
 var CONFIG={
  leadEndpoint:"",
  mlsUrl:"https://michaelknowles.kw.com",
- pdf:{seller:"guides/Seller-Playbook.pdf",buyer:"guides/Buyer-Playbook.pdf"},
+ pdfBase:"guides/",
  social:{facebook:"",instagram:"",linkedin:"",google:""}
 };
+var G=window.GUIDES||[],TM=window.TESTIMONIALS||[];
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+function slide(g,id){return g.slides.filter(function(s){return s.id===id})[0]}
+function gById(id){return G.filter(function(g){return g.id===id})[0]}
+function blk(sl,t){return sl.blocks.filter(function(b){return b.t===t})[0]}
+var S=gById("seller"),B=gById("buyer");
+function fmt(n){return "$"+Math.round(n).toLocaleString("en-US")}
+
 var leads=[];
 function save(type,data){
  var rec=Object.assign({type:type,at:new Date().toISOString()},data);leads.push(rec);
@@ -436,12 +722,107 @@ function validate(form){
 function formData(form){var o={};$$("input,textarea,select",form).forEach(function(f){if(f.type==="radio"&&!f.checked)return;if(f.name)o[f.name]=f.value.trim()});return o}
 $$("input,textarea").forEach(function(f){f.addEventListener("input",function(){var w=f.closest(".fl");if(w){w.classList.remove("bad");var e=$(".err",w);if(e)e.textContent=""}})});
 
+/* nav */
 var burger=$("#burger"),links=$("#links");
 burger.addEventListener("click",function(){var o=links.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
 $$("#links a").forEach(function(a){a.addEventListener("click",function(){links.classList.remove("open");burger.setAttribute("aria-expanded","false")})});
 
+/* it's all about you */
+var you=slide(S,"you");if(you){blk(you,"list").items.forEach(function(t){$("#youList").appendChild(el("li",null,t))})}
+
+/* KW values */
+var kw=slide(S,"kw");if(kw){var vc=blk(kw,"cols");vc.cols.forEach(function(c){var d=el("div");d.appendChild(el("b",null,c.h));d.appendChild(document.createTextNode(c.x));$("#values").appendChild(d)})}
+
+/* what I do */
+var doS=slide(S,"do");if(doS){blk(doS,"cols").cols.forEach(function(c){var d=el("div","how-card reveal");d.appendChild(el("h3",null,c.h));d.appendChild(el("p",null,c.x));$("#howGrid").appendChild(d)});}
+
+/* process tabs */
+var tl=$("#tl"),tlNote=$("#tlNote");
+function renderTab(which){
+ tl.textContent="";
+ if(which==="seller"){
+  blk(slide(S,"process"),"cols").cols.forEach(function(c){var d=el("div","step");d.appendChild(el("h3",null,c.h));var u=el("ul");c.items.forEach(function(i){u.appendChild(el("li",null,i))});d.appendChild(u);tl.appendChild(d)});
+  tlNote.textContent="I will work hard to make the sale of your home as smooth and stress-free as possible!";
+ }else{
+  blk(slide(B,"process"),"steps").items.forEach(function(s){var d=el("div","step");d.appendChild(el("h3",null,s.h));d.appendChild(el("p",null,s.x));tl.appendChild(d)});
+  tlNote.textContent="Five common items we negotiate: price, terms, inclusions, possession, and contingencies. We’ll work through all of them together. That’s my commitment to you.";
+ }
+}
+$$(".tabs button").forEach(function(b){b.addEventListener("click",function(){$$(".tabs button").forEach(function(x){x.setAttribute("aria-selected",x===b)});renderTab(b.dataset.tab)})});
+renderTab("seller");
+
+/* 12-point plan + faq */
+blk(slide(S,"plan"),"list").items.forEach(function(t){$("#planGrid").appendChild(el("div","pt reveal",t))});
+blk(slide(S,"faq"),"faq").items.forEach(function(f,i){
+ var q=el("div","qa"),b=el("button",null,f.q);b.type="button";b.setAttribute("aria-expanded","false");var a=el("div",null,f.a);
+ b.addEventListener("click",function(){var o=q.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+ q.appendChild(b);q.appendChild(a);$("#faqList").appendChild(q);
+});
+
+/* pricing pyramid */
+var LAYERS=[["+15%","10%","#c9d4ff","#232E66","+15% over market value"],["+10%","30%","#9fb4f0","#232E66","+10% over market value"],["Market value","60%","#D31145","#fff","market value"],["-10%","75%","#4a5ca8","#fff","10% under market value"],["-15%","90%","#232E66","#fff","15% under market value"]];
+function drawPyramid(svg,out){
+ var ns="http://www.w3.org/2000/svg",cx=290,h=58,base=330;
+ LAYERS.forEach(function(L,i){
+  var yt=8+i*(h+4),yb=yt+h,wt=base*i/5+16,wb=base*(i+1)/5;
+  var g=document.createElementNS(ns,"g");g.setAttribute("tabindex","0");g.setAttribute("role","button");g.setAttribute("aria-label",L[0]+": "+L[1]+" of potential buyers will look at the property");
+  var p=document.createElementNS(ns,"polygon");p.setAttribute("points",[cx-wt/2,yt,cx+wt/2,yt,cx+wb/2,yb,cx-wb/2,yb].join(" "));p.setAttribute("fill",L[2]);p.setAttribute("stroke","#fff");p.setAttribute("stroke-width","2");g.appendChild(p);
+  var t=document.createElementNS(ns,"text");t.setAttribute("x",cx);t.setAttribute("y",yt+h/2+6);t.setAttribute("text-anchor","middle");t.setAttribute("font-size","20");t.setAttribute("font-weight","800");t.setAttribute("fill",L[3]);t.textContent=L[1];g.appendChild(t);
+  var l=document.createElementNS(ns,"text");l.setAttribute("x",4);l.setAttribute("y",yt+h/2+5);l.setAttribute("font-size",L[0]==="Market value"?"14":"15");l.setAttribute("font-weight",L[0]==="Market value"?"800":"600");l.setAttribute("fill",L[0]==="Market value"?"#D31145":"#2b2f3a");l.textContent=L[0];g.appendChild(l);
+  function show(){$$("g",svg).forEach(function(x){x.classList.remove("on")});g.classList.add("on");if(out){out.textContent="";var b=el("b",null,L[1]);out.appendChild(document.createTextNode("Priced at "));out.appendChild(el("b",null,L[4]));out.appendChild(document.createTextNode(", about "));out.appendChild(b);out.appendChild(document.createTextNode(" of potential buyers will look at your property."))}}
+  g.addEventListener("mouseenter",show);g.addEventListener("focus",show);g.addEventListener("click",show);svg.appendChild(g);
+ });
+}
+drawPyramid($("#pyr"),$("#pyrOut"));
+var fs=slide(S,"factors");if(fs){blk(fs,"table").rows.forEach(function(r){var d=el("div","fac"+(r[1].indexOf("YOU")>-1?" you-f":""));d.appendChild(el("small",null,"Factor"));d.appendChild(el("b",null,r[0]));d.appendChild(el("span",null,r[1]));$("#factors").appendChild(d)})}
+(function(){var f=$("#factors");if(f){var h=el("div");h.style.cssText="grid-column:1/-1;font-size:17px;font-weight:700;color:#111318;margin-bottom:-4px";h.textContent="The time it takes to sell a home depends on five key factors.";f.insertBefore(h,f.firstChild)}})();
+
+/* checklist */
+var prep=slide(S,"prep"),ckCols=blk(prep,"cols").cols,ckTotal=0,ckState={};
+try{ckState=JSON.parse(localStorage.getItem("mk_ck")||"{}")}catch(e){}
+ckCols.forEach(function(c,ci){
+ $("#ckList").appendChild(el("h4",null,c.h));
+ c.items.forEach(function(t,ii){
+  var k=ci+"-"+ii,lab=el("label"),inp=el("input");inp.type="checkbox";inp.checked=!!ckState[k];
+  inp.addEventListener("change",function(){ckState[k]=inp.checked;try{localStorage.setItem("mk_ck",JSON.stringify(ckState))}catch(e){}upd()});
+  lab.appendChild(inp);lab.appendChild(el("span",null,t));$("#ckList").appendChild(lab);ckTotal++;
+ });
+});
+function upd(){var n=Object.keys(ckState).filter(function(k){return ckState[k]}).length;$("#ckBar").style.width=(ckTotal?n/ckTotal*100:0)+"%";$("#ckTxt").textContent=n+" of "+ckTotal+" done"}
+upd();
+
+/* payment calculator */
+function calc(){
+ var P=Math.max(0,parseFloat($("#c1").value)||0),r=Math.max(0,parseFloat($("#c2").value)||0)/100/12,n=(parseInt($("#c3").value,10)||30)*12;
+ var pi=r===0?P/n:P*r/(1-Math.pow(1+r,-n));
+ var t=Math.max(0,parseFloat($("#c4").value)||0)/12,ins=Math.max(0,parseFloat($("#c5").value)||0)/12;
+ $("#rPI").textContent=fmt(pi);$("#rT").textContent=fmt(t);$("#rI").textContent=fmt(ins);$("#rTot").textContent=fmt(pi+t+ins);
+ $("#rC").textContent=fmt(P*0.02)+" to "+fmt(P*0.05);
+}
+$$("#calc input,#calc select").forEach(function(i){i.addEventListener("input",calc)});calc();
+
+/* testimonials */
+var tmFilter="all",tmAll=false,wall=$("#tmWall");
+function renderTM(){
+ wall.textContent="";
+ var list=TM.filter(function(t){return tmFilter==="all"||t.type===tmFilter||t.type==="both"});
+ var shown=tmAll?list:list.slice(0,6);
+ shown.forEach(function(t){
+  var d=el("figure","tm"+(t.x.length>330?" clamp":""));d.style.margin="0 0 20px";
+  var p=el("p",null,t.x);d.appendChild(p);
+  if(t.x.length>330){var b=el("button",null,"Read more");b.type="button";b.addEventListener("click",function(){var c=d.classList.toggle("clamp");b.textContent=c?"Read more":"Show less"});d.appendChild(b)}
+  d.appendChild(el("b",null,t.by));wall.appendChild(d);
+ });
+ $("#tmMore").style.display=(!tmAll&&list.length>6)?"":"none";
+}
+$$(".filters button").forEach(function(b){b.addEventListener("click",function(){$$(".filters button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});tmFilter=b.dataset.f;renderTM()})});
+$("#tmMore").addEventListener("click",function(){tmAll=true;renderTM()});
+renderTM();
+
+/* guide descriptions */
 $$(".toggle").forEach(function(t){t.addEventListener("click",function(){var d=t.previousElementSibling.classList.toggle("open");t.textContent=d?"Show less":"Read full description"})});
 
+/* modals */
 var lastFocus=null;
 function openModal(m){lastFocus=document.activeElement;m.classList.add("show");document.body.style.overflow="hidden";var f=$("input:not([type=radio])",m);setTimeout(function(){if(f&&f.offsetParent)f.focus()},30)}
 function closeModal(m){m.classList.remove("show");document.body.style.overflow="";if(lastFocus)lastFocus.focus()}
@@ -449,7 +830,10 @@ $$(".modal").forEach(function(m){
  m.addEventListener("click",function(e){if(e.target===m)closeModal(m)});
  $$("[data-close]",m).forEach(function(b){b.addEventListener("click",function(){closeModal(m)})});
 });
-document.addEventListener("keydown",function(e){if(e.key==="Escape"){$$(".modal.show").forEach(closeModal);closeReader()}});
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"){$$(".modal.show").forEach(closeModal);closeDeck()}
+ var dk=$("#deck");if(dk.classList.contains("show")){if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)}
+});
 
 var mMls=$("#mMls");
 function showMls(){$("#mForm").style.display="";$("#mOk").style.display="none";openModal(mMls)}
@@ -468,15 +852,16 @@ $("#mlsForm").addEventListener("submit",function(e){
  var a=document.createElement("a");a.href=CONFIG.mlsUrl;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
 });
 
+/* guide gate */
 var mGuide=$("#mGuide"),cur=null;
-function guideById(id){return (window.GUIDES||[]).filter(function(g){return g.id===id})[0]}
+function pdfUrl(g){return CONFIG.pdfBase?CONFIG.pdfBase+g.pdf_name:""}
 function showGuideState(g,done){
  $("#gForm").style.display=done?"none":"";$("#gOk").style.display=done?"":"none";
- var pdf=CONFIG.pdf[g.id],a=$("#gPdf");a.style.display=pdf?"":"none";if(pdf)a.href=pdf;
+ var u=pdfUrl(g),a=$("#gPdf");a.style.display=u?"":"none";if(u)a.href=u;
 }
 $$("[data-guide]").forEach(function(b){b.addEventListener("click",function(){
- var g=guideById(b.dataset.guide);if(!g)return;cur=g;
- if(unlocked(g.id)){if(b.dataset.mode==="read"||!CONFIG.pdf[g.id]){openReader(g)}else{window.open(CONFIG.pdf[g.id],"_blank")}return}
+ var g=gById(b.dataset.guide);if(!g)return;cur=g;
+ if(unlocked(g.id)){if(b.dataset.mode==="download"&&pdfUrl(g)){window.open(pdfUrl(g),"_blank")}else{openDeck(g)}return}
  $("#gTitle").textContent=b.dataset.mode==="read"?"Read the guide for free":"Download your free guide";
  $("#gLead").textContent=g.title+". Enter your details to unlock instant access.";
  $("#guideForm").reset();$$(".bad",mGuide).forEach(function(x){x.classList.remove("bad")});$$(".err",mGuide).forEach(function(x){x.textContent=""});
@@ -485,34 +870,60 @@ $$("[data-guide]").forEach(function(b){b.addEventListener("click",function(){
 })});
 $("#guideForm").addEventListener("submit",function(e){
  e.preventDefault();if(!validate(this)||!cur)return;
- save("guide_download",Object.assign(formData(this),{guide:cur.title}));setUnlocked(cur.id);
- showGuideState(cur,true);
+ save("guide_download",Object.assign(formData(this),{guide:cur.title}));setUnlocked(cur.id);showGuideState(cur,true);
 });
-$("#gRead").addEventListener("click",function(){closeModal(mGuide);openReader(cur)});
+$("#gRead").addEventListener("click",function(){closeModal(mGuide);openDeck(cur)});
 
-var reader=$("#reader");
-function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
-function openReader(g){
- $("#rName").textContent=g.title;var b=$("#rBody");b.textContent="";
- var art=el("article","r-art"),cv=el("div","cv "+(g.id==="seller"?"sell":""));
- cv.appendChild(el("h1",null,g.title));cv.appendChild(el("p",null,g.subtitle));art.appendChild(cv);
- art.appendChild(el("p","intro",g.intro));
- g.sections.forEach(function(s){
-  art.appendChild(el("h2",null,s.h));
-  (s.p||[]).forEach(function(t){art.appendChild(el("p",null,t))});
-  if(s.bullets){var u=el("ul");s.bullets.forEach(function(t){u.appendChild(el("li",null,t))});art.appendChild(u)}
+/* deck reader */
+var deck=$("#deck"),dg=null,di=0;
+function renderBlocks(root,bl){
+ bl.forEach(function(b){
+  if(b.t==="p")root.appendChild(el("p",null,b.x));
+  else if(b.t==="list"){var u=el(b.style==="num"?"ol":"ul",b.style==="num"?"n":"b");b.items.forEach(function(i){u.appendChild(el("li",null,i))});root.appendChild(u)}
+  else if(b.t==="cols"){var g=el("div","cg");b.cols.forEach(function(c){var d=el("div");d.appendChild(el("h3",null,c.h));if(c.x)d.appendChild(el("p",null,c.x));if(c.items){var u=el("ul");c.items.forEach(function(i){u.appendChild(el("li",null,i))});d.appendChild(u)}g.appendChild(d)});root.appendChild(g)}
+  else if(b.t==="call")root.appendChild(el("div","call",b.x));
+  else if(b.t==="faq")b.items.forEach(function(f){var q=el("div","qa");q.appendChild(el("h3",null,f.q));q.appendChild(el("p",null,f.a));root.appendChild(q)});
+  else if(b.t==="steps"){var o=el("ol","n");b.items.forEach(function(s){var li=el("li");li.appendChild(el("b",null,s.h+". "));li.appendChild(document.createTextNode(s.x));o.appendChild(li)});root.appendChild(o)}
+  else if(b.t==="stat"){var s=el("div","stats2");b.items.forEach(function(x){var d=el("div");d.appendChild(el("b",null,x.n));d.appendChild(el("span",null,x.l));s.appendChild(d)});root.appendChild(s)}
+  else if(b.t==="quote")b.ids.forEach(function(id){var t=TM.filter(function(x){return x.id===id})[0];if(!t)return;var q=el("blockquote");q.appendChild(el("p",null,"“"+t.x+"”"));q.appendChild(el("cite",null,t.by));root.appendChild(q)});
+  else if(b.t==="table"){var tb=el("table"),th=el("tr");b.head.forEach(function(h){th.appendChild(el("th",null,h))});tb.appendChild(th);b.rows.forEach(function(r){var tr=el("tr");r.forEach(function(c){tr.appendChild(el("td",null,c))});tb.appendChild(tr)});root.appendChild(tb)}
+  else if(b.t==="pyramid"){var w=el("div","pyr");var ns="http://www.w3.org/2000/svg",sv=document.createElementNS(ns,"svg");sv.setAttribute("viewBox","0 0 520 330");sv.setAttribute("role","group");sv.setAttribute("aria-label","Pricing pyramid");w.appendChild(sv);var o=el("div","readout","Select a layer to see how asking price compares with buyer interest.");o.setAttribute("aria-live","polite");w.appendChild(o);w.appendChild(el("div","cap","Percentage of potential buyers who will look at the property"));root.appendChild(w);drawPyramid(sv,o)}
  });
- art.appendChild(el("div","close",g.closing));art.appendChild(el("p","disc",window.GUIDE_DISCLAIMER||""));
- b.appendChild(art);reader.classList.add("show");document.body.style.overflow="hidden";b.scrollTop=0;
 }
-function closeReader(){if(reader.classList.contains("show")){reader.classList.remove("show");document.body.style.overflow=""}}
-$("[data-close-reader]").addEventListener("click",closeReader);
+function renderSlide(){
+ var s=dg.slides[di],r=$("#dIn");r.textContent="";
+ r.appendChild(el("div","d-k",s.kicker));r.appendChild(el("h2",null,s.title));renderBlocks(r,s.blocks);
+ if(di===dg.slides.length-1){r.appendChild(el("p",null,window.GUIDE_DISCLAIMER||"")).style.cssText="font-size:12.5px;color:#6a7080;margin-top:28px"}
+ $$("#dToc button").forEach(function(b,i){b.classList.toggle("on",i===di)});$("#dSel").value=di;
+ $("#dPg").style.width=((di+1)/dg.slides.length*100)+"%";$("#dCount").textContent=(di+1)+" / "+dg.slides.length;
+ $("#dPrev").style.visibility=di===0?"hidden":"visible";$("#dNext").textContent=di===dg.slides.length-1?"Finish":"Next";
+ var sc=$("#dSlide");sc.scrollTop=0;
+}
+function go(d){var n=di+d;if(n<0)return;if(n>=dg.slides.length){closeDeck();return}di=n;renderSlide()}
+function openDeck(g,i){
+ dg=g;di=i||0;$("#dBand").textContent=g.band;$("#dSub").textContent=g.band_sub;$("#dTag").textContent="Keller Williams Memorial";
+ var toc=$("#dToc"),sel=$("#dSel");toc.textContent="";sel.textContent="";
+ g.slides.forEach(function(s,k){var b=el("button",null,s.title.length>46?s.kicker:s.title);b.type="button";b.addEventListener("click",function(){di=k;renderSlide()});toc.appendChild(b);var o=el("option",null,(k+1)+". "+(s.title.length>46?s.kicker:s.title));o.value=k;sel.appendChild(o)});
+ var u=pdfUrl(g),a=$("#dPdf");a.style.display=u?"":"none";if(u)a.href=u;
+ deck.classList.add("show");document.body.style.overflow="hidden";renderSlide();$("#dSlide").focus();
+}
+function closeDeck(){if(deck.classList.contains("show")){deck.classList.remove("show");document.body.style.overflow=""}}
+$("#dClose").addEventListener("click",closeDeck);$("#dPrev").addEventListener("click",function(){go(-1)});$("#dNext").addEventListener("click",function(){go(1)});
+$("#dSel").addEventListener("change",function(){di=parseInt(this.value,10);renderSlide()});
 
+/* contact */
 $("#contactForm").addEventListener("submit",function(e){
  e.preventDefault();if(!validate(this))return;
  save("contact",formData(this));this.style.display="none";$("#contactOk").style.display="block";
 });
 $$("[data-social]").forEach(function(a){var u=CONFIG.social[a.dataset.social];if(u){a.href=u;a.target="_blank";a.rel="noopener"}else{a.addEventListener("click",function(e){e.preventDefault()})}});
+var gr=$("#googleRev");if(CONFIG.social.google){gr.href=CONFIG.social.google;gr.target="_blank";gr.rel="noopener"}else{gr.addEventListener("click",function(e){e.preventDefault()})}
+
+/* scroll reveal */
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+ $$(".reveal").forEach(function(n){io.observe(n)});
+}else{$$(".reveal").forEach(function(n){n.classList.add("in")})}
 })();
 </script>
 </body>
